@@ -1,0 +1,10 @@
+{
+  "label": "动车组",
+  "position": 4,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "SimRail 动车组图鉴，收录各型动车组（如 ED250 Pendolino、EN57/EN71 Kibel、EN76/EN96 Elf、36WEd Impuls 2 等）的简介、技术数据等信息。",
+    "slug": "/vehicle/emu/"
+  }
+}
