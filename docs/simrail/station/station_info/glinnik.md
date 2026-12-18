@@ -1,5 +1,5 @@
 ---
-sidebar_position: 12
+sidebar_position: 15
 title: LCS Glinnik（格林尼克）
 description: 本文介绍 SimRail（模拟铁路）中 Glinnik（格林尼克）与 Stryków（斯特勒库夫）车站的信息，涵盖两站的位置、所属 DLC（Łódź North Region，罗兹北部区域）、调度面板、CCTV 摄像头及其所控道口、无线电频道，以及解锁本站所需的调度时长与车站难度（2 星）。
 keywords: [SimRail, Glinnik, 格林尼克, Stryków, 斯特勒库夫, 车站, Łódź North Region, 罗兹北部区域, 调度面板, CCTV, 无线电频道]

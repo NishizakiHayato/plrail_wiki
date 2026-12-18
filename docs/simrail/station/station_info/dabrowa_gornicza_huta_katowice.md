@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 8
 title: Dąbrowa Górnicza Huta Katowice（栋布罗瓦-古尔尼恰 卡托维兹钢铁厂）
 description: 本文介绍 SimRail（模拟铁路）中 Dąbrowa Górnicza Huta Katowice（栋布罗瓦-古尔尼恰 卡托维兹钢铁厂）车站的信息，涵盖该站的位置、调度面板、CCTV 摄像头及其所控道口、无线电频道，以及解锁本站所需的调度时长与车站难度（1 星）。
 keywords: [SimRail, Dąbrowa Górnicza Huta Katowice, 栋布罗瓦-古尔尼恰 卡托维兹钢铁厂, 车站, 调度面板, CCTV, 无线电频道]
