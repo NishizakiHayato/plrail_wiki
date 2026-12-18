@@ -1,5 +1,5 @@
 ---
-sidebar_position: 56
+sidebar_position: 67
 title: Stara Wieś（斯塔拉维西）
 description: 本文介绍 SimRail（模拟铁路）中 Stara Wieś（斯塔拉维西）车站的信息，涵盖该站的位置、所属 DLC（Łódź North Region，罗兹北部区域）、调度面板、轨道长度、CCTV 摄像头及其所控道口、无线电频道，以及解锁本站所需的调度时长与车站难度（2 星）。
 keywords: [SimRail, Stara Wieś, 斯塔拉维西, 车站, Łódź North Region, 罗兹北部区域, 调度面板, 轨道长度, CCTV, 无线电频道]
